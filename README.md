@@ -28,6 +28,27 @@ A formal mathematical framework unifying Aubin’s viability theory, Kooijman’
 * **Accessible Mathematical Introduction:** *A Vector-Geometric Framework for Autonomous Viability and Metabolic Allocation*  
   [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24883060.svg)](https://doi.org/10.5281/zenodo.24883060)
 
+# Autonomous Viability 2
+
+**A Complete Vector-Geometric and Differential Framework Across Biological Scales**
+
+📄 **[Read the Paper (PDF)](./Autonomous_Viability_2.pdf)** | 🔗 **[Zenodo DOI](https://doi.org/10.5281/zenodo.XXXXXXX)](https://doi.org/10.5281/zenodo.25811517)**
+
+## Overview
+
+*Autonomous Viability 2* is a self-contained mathematical framework connecting physical conservation laws, prebiotic reaction kinetics, cellular homeostasis, layered sensory–control agency, and ecological carrying capacity. Rather than relying on ad-hoc reward functions or advanced mathematical machinery, every scale is formulated using undergraduate linear algebra, multivariable gradients, single-variable optimization, and two-dimensional differential and difference equations.
+
+## What Is Covered
+
+* **Physical Rules & Fission:** Finite-temperature thermal noise and Landauer belief-update costs, additive mass conservation, and column-sum conditions for mass-preserving division.
+* **Thermodynamic Gates & Horizons:** Smooth Boltzmann/sigmoid switching, spherical cooling ceilings, signaling limits, optimal cruise speeds, Kramers memory–catalysis separation, and symmetric barrier-graph basins.
+* **Prebiotic Kinetics:** Leaky nucleation breaking the zero state, unique self-inhibited waste equilibria, and Perron–Frobenius catalytic ignition.
+* **Cellular Homeostasis:** Logarithmic barrier shadow prices, dynamic valuation-covector conservation, orthogonal drift-free projection, autophagy passivity, and energy-observability stabilization.
+* **Layered Agency & Ecology:** Scalar sensory cone collapse, damped second-order tracking with Jury stability and entropy export, deadbeat noise amplification, and Liebig energetic–spatial carrying capacity.
+
+## Compile from Source
+
+To build the PDF locally from the LaTeX source, run `pdflatex Autonomous_Viability_2.tex` (run twice to resolve cross-references and citations).
 
 ---
 
