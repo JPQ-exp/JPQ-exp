@@ -32,7 +32,7 @@ A formal mathematical framework unifying Aubin’s viability theory, Kooijman’
 
 **A Complete Vector-Geometric and Differential Framework Across Biological Scales**
 
-📄 **[Read the Paper (PDF)](./Autonomous_Viability_2.pdf)** | 🔗 **[Zenodo DOI](https://doi.org/10.5281/zenodo.XXXXXXX)](https://doi.org/10.5281/zenodo.25811517)**
+📄 **[Read the Paper (PDF)](./Autonomous_Viability_2.pdf)** | 🔗 **[[Zenodo DOI](https://doi.org/10.5281/zenodo.XXXXXXX)](https://doi.org/10.5281/zenodo.25811517)]**
 
 ## Overview
 
