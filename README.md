@@ -34,6 +34,11 @@ A self-contained theoretical paper connecting physical conservation laws and fin
 
 - **Read on Zenodo:** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25838835.svg)](https://doi.org/10.5281/zenodo.25838835)
 
+### Dissipative Cognitive Workplace Architecture: A Vector-Geometric Continuation on Layered Agency, Self-Monitoring, and Multi-Agent Coupling
+
+A theoretical continuation extending the physical and viability foundations into a four-layer cognitive architecture (Layers 0–3) paired with a parallel pre-reflective social module (Π_soc). Covers dual lineage priors and innate systemizing, the 4D dynamic workplace and relabeling gauge symmetry, gated episodic memory with counterfactual inhibitory veto and viability-graded policy entropy, delayed second-order self-monitoring (acyclic DAG recursion, predictive conflict damping, the thermodynamic cognition valley, selective rule invalidation, and causal-delay mirror self-recognition), normative equity and mandatory viability-clamp safety invariants, mercy versus relational forgiveness (including the wealthy-victim blindspot repair), and bounded depth-two recursive Theory of Mind. Proved strictly with undergraduate-level mathematics and explicit post-proof scope boundaries; purely theoretical—no simulations, experimental data, or citations.
+
+- **Read on Zenodo:** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25839506.svg)](https://doi.org/10.5281/zenodo.25839506)
 ---
 
 ### 2. Open-Weight Systems & Reasoning LLMs (`JPQ24` on Hugging Face)
