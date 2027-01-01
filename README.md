@@ -20,13 +20,14 @@ Rather than treating agency, purpose, or safety as detached abstractions, this w
 
 ## Start Here: Research Pillars & Entry Points
 
-### 1. Theoretical Biology & Biosemiotics (*Axiomatic Dissipative Agency*)
-A formal mathematical framework unifying Aubin’s viability theory, Kooijman’s dynamic energy budgets, Riemannian optimal control, and measurable semiotic closure—published in both a complete foundational treatise and an accessible undergraduate-level formulation.
+### Compact Reduced Equations of RGC–ADA and Holonic Regulation
 
-* **Foundational Treatise (Full Proofs & Benchmarks):** *Axiomatic Dissipative Agency: A Thermodynamic, Semiotic, and Variational Foundation for Embodied Autonomous Systems*  
-  [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24200136.svg)](https://doi.org/10.5281/zenodo.24200136)
-* **Accessible Mathematical Introduction:** *A Vector-Geometric Framework for Autonomous Viability and Metabolic Allocation*  
-  [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24883060.svg)](https://doi.org/10.5281/zenodo.24883060)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25871773.svg)](https://doi.org/10.5281/zenodo.25871773)
+
+A concise, self-contained reference sheet unifying **`RGC_ADA_Core_R`** and **one-level holonic regulation** into **14 connected equations across five scales**—from thermal choice and prebiotic ignition to cellular energy observability, strict one-level hierarchical screening, noisy predictive damping, and ecological carrying capacity.
+
+Built on a single master spine—**monoid stocks, directed hypergraph flows, ODE dynamics, and finite-temperature KL update costs**—the document also includes compact symbol keys, two worked numerical examples, pseudocode for a holonic foraging agent, and a reproducibility reminder for `holon_benchmark.py`. *(Full numerical benchmarks and figures will follow in a companion deposit.)*
+
 
 ### Foundations of Multi-Scale Autonomous Viability: A Vector-Geometric and Differential Framework
 
